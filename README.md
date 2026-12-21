@@ -1,6 +1,12 @@
 <div align="center">
 
 <a href="https://shalwincs.github.io">
+  <img src="./profile.webp" width="116" height="116" alt="Shalwin CS" />
+</a>
+
+<br/>
+
+<a href="https://shalwincs.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=28&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Shalwin+CS+%F0%9F%91%8B;Flutter+Developer+%7C+Clean+Architecture+%26+DDD;Architecting+Scalable+Mobile+%26+Enterprise+Systems;Growing+toward+Solution+Architecture%2C+Spring+Boot+%26+AI" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=28&pause=1200&color=0E7490&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Shalwin+CS+%F0%9F%91%8B;Flutter+Developer+%7C+Clean+Architecture+%26+DDD;Architecting+Scalable+Mobile+%26+Enterprise+Systems;Growing+toward+Solution+Architecture%2C+Spring+Boot+%26+AI" />
@@ -106,6 +112,6 @@ I'm a Flutter developer from Kochi with 3 years of experience building productio
 
 ### Connect
 
-- **Portfolio:** [shalwincs.github.io](https://shalwincs.github.io) *(coming live in Task 3)*
+- **Portfolio:** [shalwincs.github.io](https://shalwincs.github.io)
 - **LinkedIn:** [linkedin.com/in/shalwin-cs](https://www.linkedin.com/in/shalwin-cs)
 - **Email:** [shalwincs7@gmail.com](mailto:shalwincs7@gmail.com)
