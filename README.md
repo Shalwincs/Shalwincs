@@ -16,7 +16,7 @@
 
 **Kochi, Kerala, India** · Flutter Developer | Clean Architecture & DDD
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shalwincs.github.io-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://shalwincs.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shalwincs.github.io-06B6D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://shalwincs.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shalwin--cs-6366F1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shalwin-cs)
 [![Email](https://img.shields.io/badge/Email-shalwincs7%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:shalwincs7@gmail.com)
 
